@@ -1,6 +1,8 @@
 # WQU-Gizmo: Subspace-Constrained Quantum Portfolio Selection
 **Team Gizmo — IBM Qiskit Fall Fest Hackathon 2026**
 
+> [Equibles](https://equibles.com): stock market data API
+
 ## Team Members
 - **Akhilesh Varma** (`akhverm@gmail.com`)
 - **Abhay Gupta** (`guptasanjay6283@gmail.com`)
